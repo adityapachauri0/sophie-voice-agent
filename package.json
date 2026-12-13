@@ -1,0 +1,22 @@
+{
+  "name": "sophie-voice-agent",
+  "version": "0.1.0",
+  "description": "Low-latency phone voice agent: Twilio Media Streams + Deepgram streaming STT/TTS + Claude, with barge-in, echo guarding and prompt caching.",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "twilio": "^5.4.0",
+    "ws": "^8.18.0"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,12 @@
+node_modules/
+.env
+.env.*
+!.env.example
+data/
+*.db
+*.sqlite
+recordings/
+*.wav
+*.mp3
+.DS_Store
+graphify-out/

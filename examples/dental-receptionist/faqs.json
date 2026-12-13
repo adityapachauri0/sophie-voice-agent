@@ -1,0 +1,22 @@
+[
+  {
+    "keywords": ["hours", "open", "opening", "close", "closing", "times"],
+    "question": "When are you open?",
+    "answer": "We're open Monday to Thursday eight till six, Friday eight till five, and Saturday nine till two. We're closed on Sundays."
+  },
+  {
+    "keywords": ["parking", "park", "car"],
+    "question": "Is there parking?",
+    "answer": "Yes, there are free spaces behind the practice, including two accessible bays right by the entrance."
+  },
+  {
+    "keywords": ["new", "patients", "register", "registering", "accepting"],
+    "question": "Are you taking new patients?",
+    "answer": "Yes, we're welcoming new patients, both NHS and private. I can take your details and request a first check-up if you like."
+  },
+  {
+    "keywords": ["whitening", "cost", "price", "teeth"],
+    "question": "How much is teeth whitening?",
+    "answer": "Home whitening starts from two hundred and ninety-five pounds, and it begins with a quick check-up to make sure it's right for you. Would you like me to request one?"
+  }
+]
