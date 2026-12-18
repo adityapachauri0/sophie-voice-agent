@@ -68,6 +68,10 @@ caller ⇄ Twilio ── μ-law 8 kHz over WebSocket ──▶ server.js
 
 v0.1. Planned next: a pluggable state-machine example, a call-recording and transcript store with retention controls, an eval harness that replays recorded calls, and more examples (clinic triage, restaurant bookings).
 
+## Maintainer
+
+Built and maintained by [Click2Leads](https://click2leads.co.uk), a UK lead generation and performance marketing company.
+
 ## License
 
 MIT
