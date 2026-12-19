@@ -1,5 +1,7 @@
 # Sophie: a low-latency phone voice agent on Claude
 
+<a href="https://builtbyindies.com/products/sophie-voice-agent?utm_source=badge&utm_medium=embed&utm_campaign=live" target="_blank"><img src="https://builtbyindies.com/badge/46b4543c-5c18-4ab6-966d-62486abfa997.svg" alt="BuiltByIndies" height="60" /></a>
+
 Sophie answers real phone calls. Twilio streams the call audio, Deepgram transcribes it live, Claude decides what to say (and when to call tools), and Deepgram's voice speaks the reply back down the line while Claude is still generating it.
 
 Getting a voice agent to work in a demo is easy. Getting one to feel natural on a real phone line is the hard part, and that's what this project is about:
